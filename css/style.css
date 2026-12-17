@@ -1,7 +1,7 @@
 /* ==========================================================
    Portfólio da Rebeca · editorial
-   Folha creme sobre um céu, título condensado + script,
-   pastas coloridas, cartões com capa. Cores vêm das ilustrações.
+   Fundo creme, título condensado + script,
+   pastas coloridas, cartões com capa.
    ========================================================== */
 
 @font-face {
@@ -34,10 +34,6 @@
 }
 
 :root {
-  --ceu-1: #8FAFD6;
-  --ceu-2: #C6D8EC;
-  --flor: #E9B23E;
-
   --folha: #FCF6F2;
   --tinta: #1C1C1E;
   --roxo: #5B43A6;
@@ -61,7 +57,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; background: var(--folha); }
 
 body {
   margin: 0;
@@ -70,12 +66,8 @@ body {
   font-size: 1.0625rem;
   line-height: 1.55;
   color: var(--tinta);
-  background:
-    radial-gradient(ellipse 60% 14% at 8% 100%, var(--flor) 0 60%, transparent 62%),
-    radial-gradient(ellipse 60% 14% at 94% 96%, #F29A2E 0 60%, transparent 62%),
-    linear-gradient(180deg, var(--ceu-1) 0%, var(--ceu-2) 55%, #E9D9A8 100%);
-  background-attachment: fixed;
-  padding: 0 clamp(0px, 4vw, 56px);
+  background: var(--folha);
+  overflow-x: hidden;
 }
 
 img { max-width: 100%; height: auto; display: block; }
@@ -99,8 +91,7 @@ a { color: inherit; }
 .folha {
   max-width: 1120px;
   margin: 0 auto;
-  background: var(--folha);
-  box-shadow: 0 0 60px rgba(28, 28, 30, .12);
+  overflow-x: clip;
 }
 
 /* ---------- Topo ---------- */
@@ -272,12 +263,11 @@ a { color: inherit; }
   gap: clamp(24px, 5vw, 56px);
   align-items: center;
   padding: 44px var(--pad);
-  background: #FFF8F6;
 }
 .janela {
   border: 2px solid var(--tinta);
   background: var(--tinta);
-  max-width: 460px;
+  max-width: 360px;
   justify-self: center;
   width: 100%;
 }
@@ -285,7 +275,7 @@ a { color: inherit; }
 .janela__barra i { width: 11px; height: 11px; border-radius: 50%; background: #FF5F57; }
 .janela__barra i:nth-child(2) { background: #FEBC2E; }
 .janela__barra i:nth-child(3) { background: #28C840; }
-.janela__tela img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.janela__tela img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
 
 .script {
   font-family: var(--script);
@@ -329,17 +319,17 @@ a { color: inherit; }
 /* ---------- Trajetória ---------- */
 .trajetoria { padding: 56px var(--pad); }
 .trajetoria .titulo-grande { margin-bottom: 32px; }
-.trajetoria__grade { display: grid; grid-template-columns: 1.4fr .6fr; gap: 36px; align-items: start; }
+.trajetoria__grade { display: grid; grid-template-columns: 1.25fr .75fr; gap: clamp(24px, 4vw, 40px); align-items: start; }
 .linha { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 22px 28px; }
 .linha li { border-top: 3px solid var(--tinta); padding-top: 10px; }
 .linha__ano { font-family: var(--forte); font-size: 1.2rem; letter-spacing: .03em; color: var(--roxo); text-transform: uppercase; }
 .linha h3 { margin: 2px 0 4px; font-size: .95rem; text-transform: uppercase; letter-spacing: .02em; }
 .linha p { margin: 0; font-size: .95rem; line-height: 1.45; }
 .trajetoria__foto { margin: 0; border: 2px solid var(--tinta); box-shadow: 8px 8px 0 var(--tinta); background: var(--azul-painel); }
-.trajetoria__foto img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+.trajetoria__foto img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 45% 40%; }
 
 /* ---------- Projetos ---------- */
-.projetos { padding: 48px var(--pad); background: #FFF8F6; }
+.projetos { padding: 48px var(--pad); }
 .projetos__grade {
   display: grid;
   grid-template-columns: 1.4fr .6fr;
@@ -413,21 +403,31 @@ a { color: inherit; }
   justify-content: center;
   gap: clamp(20px, 5vw, 48px);
   flex-wrap: wrap;
-  padding: 48px var(--pad);
-  background: var(--azul-painel);
+  padding: 48px var(--pad) 64px;
 }
 .contato__foto { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; border: 3px solid var(--tinta); }
-.contato > div { text-align: left; }
+.contato > div { text-align: left; min-width: 0; }
+.selecao { max-width: 100%; overflow-wrap: anywhere; }
 .contato .titulo-grande { margin-bottom: 12px; text-align: left; }
 .contato p { margin: 0 0 18px; }
 
 /* ---------- Telas menores ---------- */
 @media (min-width: 861px) { .titulao__forte { font-size: clamp(3.4rem, 9.5vw, 7.6rem); } }
+@media (max-width: 1000px) {
+  .projetos__grade { grid-template-columns: 1fr; }
+  .linha { grid-template-columns: 1fr; }
+}
 @media (max-width: 860px) {
-  .hero { grid-template-columns: 1fr; padding-bottom: 80px; }
-  .hero__cena { margin: 28px auto 0; width: min(100%, 420px); }
-  .sobre, .trajetoria__grade, .projetos__grade { grid-template-columns: 1fr; }
-  .trajetoria__foto { max-width: 340px; }
+  .hero { grid-template-columns: 1fr; padding-bottom: 80px; text-align: center; }
+  .hero__sub { margin-left: auto; margin-right: auto; }
+  .redes { justify-content: center; }
+  .titulao__script { margin-left: 0; }
+  .hero__cena { margin: 28px auto 0; width: min(100%, 420px); min-height: 0; }
+  .sobre, .trajetoria__grade { grid-template-columns: 1fr; }
+  .linha { grid-template-columns: 1fr 1fr; }
+  .trajetoria__foto { max-width: 420px; width: 100%; justify-self: center; }
+  .trajetoria__foto img { aspect-ratio: 3 / 2; }
+  .janela { max-width: 320px; }
   .contato { text-align: center; }
   .contato > div, .contato .titulo-grande { text-align: center; }
   .pasta--rosa { left: 0; }
@@ -437,10 +437,29 @@ a { color: inherit; }
 }
 
 @media (max-width: 520px) {
-  body { padding: 0; font-size: 1rem; }
-  .topo { justify-content: center; text-align: center; }
+  body { font-size: 1rem; }
+  .topo { justify-content: center; text-align: center; padding-top: 18px; }
+  .topo__menu { justify-content: center; gap: 6px 18px; font-size: .85rem; }
+  .hero { padding-top: 16px; }
+  .hero__cena { width: 100%; padding: 0 44px; }
+  .pasta { font-size: .55rem; }
+  .pasta__icone { width: 46px; height: 34px; }
+  .pasta__icone::before { width: 20px; height: 9px; top: -7px; }
+  .pasta--rosa, .pasta--azul { left: 0; }
+  .pasta--laranja, .pasta--verde { right: 0; }
   .justo { text-align: left; }
   .linha { grid-template-columns: 1fr; }
+  .faixa-escura { font-size: 1.15rem; padding: 12px 16px; justify-content: space-around; }
+  .titulo-grande { margin-bottom: 24px; }
+  .trajetoria, .projetos, .sobre { padding-top: 36px; padding-bottom: 36px; }
+  .destaque { padding: 22px 16px; }
+  .chat__mensagens { padding: 10px; }
+  .msg { max-width: 92%; }
+  .chat__perguntas { padding: 0 10px 12px; }
+  .chat__pergunta { text-align: left; }
+  .trajetoria__foto { width: calc(100% - 6px); justify-self: start; box-shadow: 6px 6px 0 var(--tinta); }
+  .contato__foto { width: 140px; height: 140px; }
+  .selecao { padding: 10px 24px; }
 }
 
 /* ---------- Menos movimento ---------- */
