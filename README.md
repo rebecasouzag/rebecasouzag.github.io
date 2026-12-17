@@ -1,15 +1,9 @@
 # rebecasouzag.github.io
 
-Meu portfólio: a história por trás dos projetos, contada em uma narrativa por rolagem.
+Meu portfólio, publicado em **https://rebecasouzag.github.io** pelo GitHub Pages.
 
-Será publicado em **https://rebecasouzag.github.io** pelo GitHub Pages.
+Design editorial: folha creme sobre o céu, título condensado com script, pastas coloridas e cartões com capa.
 
-Em construção.
-
-## Próximas etapas
-
-1. Fechar o roteiro.
-2. Montar o esqueleto em [Astro](https://astro.build), com os capítulos escritos em Markdown.
-3. Criar a narrativa por rolagem só com CSS, com alternativa para quem prefere menos movimento.
-4. Adicionar SEO e prévia de link (Open Graph).
-5. Publicar por GitHub Actions.
+- `index.html`: conteúdo · `css/style.css`: visual
+- `js/caesi-demo.js`: chat simulado do caesi-help
+- `assets/rebeca/`: ilustrações · `assets/fontes/`: fontes

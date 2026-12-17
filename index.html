@@ -5,301 +5,145 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rebeca · Ciência da Computação na UFCG</title>
   <meta name="description" content="Portfólio da Rebeca, estudante de Ciência da Computação na UFCG. Uso tecnologia, educação e representação para facilitar a vida das pessoas.">
-  <meta name="theme-color" content="#F7ECE2">
+  <meta name="theme-color" content="#9DB9D9">
   <meta property="og:title" content="Rebeca · Ciência da Computação na UFCG">
   <meta property="og:description" content="Uso tecnologia, educação e representação para facilitar a vida das pessoas.">
   <meta property="og:type" content="website">
-  <link rel="icon" href="assets/rebeca/rosto-neutro.webp" type="image/webp">
-  <link rel="preload" href="assets/fontes/shantell-sans-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="assets/fotos/icone.webp" type="image/webp">
+  <link rel="preload" href="assets/fontes/anton-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fontes/mrs-saint-delafield-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fontes/atkinson-hyperlegible-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/rebeca/caminhada.webp" as="image" type="image/webp">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<a class="pular" href="#comeco">Pular para a história</a>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-<!-- A Rebeca que caminha (fixa na tela; o JS move e troca os quadros) -->
-<div class="andarilha" id="andarilha">
-  <p class="reacao" id="reacao" aria-live="polite" hidden>
-    <img class="avatar reacao__rosto" id="reacao-rosto" src="assets/rebeca/rosto-piscadinha.webp" width="56" height="56" alt="">
-    <span class="balao balao--reacao" id="reacao-texto"></span>
-  </p>
-  <button class="rebeca" id="rebeca" type="button" aria-label="Rebeca. Clique para uma reação">
-    <span class="rebeca__corpo" id="rebeca-corpo">
-      <span class="rebeca__janela">
-        <img class="rebeca__sprite" id="rebeca-sprite" src="assets/rebeca/caminhada.webp" width="1260" height="288" alt="" decoding="async" fetchpriority="high">
-      </span>
-      <img class="rebeca__alt rebeca__mala" src="assets/rebeca/mudanca-mala.webp" width="261" height="312" alt="" loading="lazy" decoding="async">
-      <img class="rebeca__alt rebeca__costas" src="assets/rebeca/costas.webp" width="211" height="289" alt="" loading="lazy" decoding="async">
-    </span>
-  </button>
-</div>
+<div class="folha">
 
-<svg class="trilha" id="trilha" aria-hidden="true" focusable="false">
-  <path id="trilha-caminho" d=""></path>
-</svg>
+  <!-- Topo -->
+  <header class="topo">
+    <a class="topo__nome" href="#inicio">Rebeca</a>
+    <nav class="topo__menu" aria-label="Principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
 
-<main id="historia">
+  <main id="conteudo">
 
-  <!-- 0 · Abertura -->
-  <section class="capitulo capitulo--abertura" id="comeco" data-cena="0">
-    <article class="quadrinho quadrinho--dir quadrinho--abertura" data-rosto="neutro">
-      <span class="rebeca-estatica" aria-hidden="true">
-        <img src="assets/rebeca/caminhada.webp" width="1260" height="288" alt="" decoding="async">
-      </span>
-      <div class="dialogo">
-        <img class="avatar" src="assets/rebeca/rosto-neutro.webp" width="56" height="56" alt="Rebeca com expressão neutra, olhando para a frente">
-        <p class="balao" tabindex="0" title="Clique ou pressione Enter para pular a digitação"><span class="balao__texto">Oi! Eu sou a Rebeca 💜</span></p>
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+      <div class="hero__texto">
+        <h1 class="titulao">
+          <span class="titulao__script">Rebeca</span>
+          <span class="titulao__forte">Portfólio</span>
+        </h1>
+        <p class="hero__sub">Estudo Ciência da Computação na UFCG e uso tecnologia, educação e representação para facilitar a vida das pessoas.</p>
+        <ul class="redes" aria-label="Links">
+          <li>
+            <a href="https://github.com/rebecasouzag" rel="me" aria-label="GitHub da Rebeca">
+              <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+            </a>
+          </li>
+        </ul>
       </div>
-      <h1>Estudo Ciência da Computação na UFCG e uso tecnologia pra facilitar a vida das pessoas.</h1>
-      <ul class="interesses" aria-label="Meus interesses">
-        <li><span aria-hidden="true">🤖</span> IA aplicada a problemas reais</li>
-        <li><span aria-hidden="true">📚</span> Educação</li>
-        <li><span aria-hidden="true">📱</span> Inclusão digital</li>
-        <li><span aria-hidden="true">📣</span> Representação estudantil</li>
-        <li><span aria-hidden="true">🏐</span> Vôlei</li>
-      </ul>
-      <p class="dica"><span class="dica__seta" aria-hidden="true">↓</span> Role a página e vem comigo.</p>
-    </article>
-  </section>
 
-  <!-- 1 · Onde tudo começou (duas paradas) -->
-  <section class="capitulo" id="onde-tudo-comecou" data-cena="1">
-    <article class="quadrinho quadrinho--esq" data-rosto="piscadinha">
-      <figure class="pose">
-        <img src="assets/rebeca/ifpi-formatura.webp" width="235" height="319" alt="Rebeca de beca e capelo azuis, segurando o diploma do IFPI e sorrindo de olhos fechados" loading="lazy" decoding="async">
-      </figure>
-      <div class="dialogo">
-        <img class="avatar" src="assets/rebeca/rosto-piscadinha.webp" width="56" height="56" alt="Rebeca dando uma piscadinha">
-        <p class="balao" tabindex="0"><span class="balao__texto">Tudo começou em Floriano, no Piauí.</span></p>
-      </div>
-      <h2>Onde tudo começou</h2>
-      <p>Fiz o técnico em informática integrado ao ensino médio no <strong>IFPI, campus Floriano</strong>, e me formei em 2021.</p>
-    </article>
-
-    <article class="quadrinho quadrinho--dir" data-rosto="piscadinha">
-      <figure class="pose">
-        <img src="assets/rebeca/gremio-microfone.webp" width="257" height="292" alt="Rebeca falando ao microfone, com a mão levantada, como presidente do grêmio estudantil" loading="lazy" decoding="async">
-      </figure>
-      <div class="dialogo">
-        <img class="avatar" src="assets/rebeca/rosto-piscadinha.webp" width="56" height="56" alt="Rebeca dando uma piscadinha">
-        <p class="balao" tabindex="0"><span class="balao__texto">Foi lá que percebi que gosto de me envolver.</span></p>
-      </div>
-      <p>Participei de várias atividades extracurriculares e fui <strong>presidente do grêmio estudantil</strong>.</p>
-    </article>
-  </section>
-
-  <!-- 2 · Primeiro trabalho -->
-  <section class="capitulo" id="primeiro-trabalho" data-cena="2">
-    <article class="quadrinho quadrinho--esq" data-rosto="neutro">
-      <figure class="pose">
-        <img src="assets/rebeca/jovem-aprendiz.webp" width="236" height="305" alt="Rebeca com crachá e camisa social, no primeiro trabalho como jovem aprendiz" loading="lazy" decoding="async">
-      </figure>
-      <div class="dialogo">
-        <img class="avatar" src="assets/rebeca/rosto-neutro.webp" width="56" height="56" alt="Rebeca com expressão neutra">
-        <p class="balao" tabindex="0"><span class="balao__texto">Depois do técnico, fui trabalhar.</span></p>
-      </div>
-      <h2>Primeiro trabalho</h2>
-      <p>Entre 2021 e 2024 trabalhei como <strong>jovem aprendiz</strong>.</p>
-    </article>
-  </section>
-
-  <!-- 3 · A mudança (a Rebeca que caminha vira a pose da mala) -->
-  <section class="capitulo" id="a-mudanca" data-cena="3" data-modo="mala">
-    <article class="quadrinho quadrinho--dir" data-rosto="rindo">
-      <figure class="pose pose--so-sem-movimento">
-        <img src="assets/rebeca/mudanca-mala.webp" width="261" height="312" alt="Rebeca andando com mochila e puxando uma mala roxa de rodinhas" loading="lazy" decoding="async">
-      </figure>
-      <div class="dialogo">
-        <img class="avatar" src="assets/rebeca/rosto-rindo.webp" width="56" height="56" alt="Rebeca rindo">
-        <p class="balao" tabindex="0"><span class="balao__texto">Em 2024 arrumei as malas e vim pra Paraíba.</span></p>
-      </div>
-      <h2>A mudança</h2>
-      <p>Entrei em <strong>Ciência da Computação na UFCG</strong>, em Campina Grande. Hoje estou no 6º período.</p>
-      <p class="rota" aria-label="Trajeto de Floriano, Piauí, para Campina Grande, Paraíba"><span>Floriano, PI</span><span class="rota__linha" aria-hidden="true"></span><span>Campina Grande, PB</span></p>
-    </article>
-  </section>
-
-  <!-- 4 · Ensinar (duas paradas) -->
-  <section class="capitulo" id="ensinar" data-cena="4">
-    <article class="quadrinho quadrinho--esq" data-rosto="neutro">
-      <figure class="pose">
-        <img src="assets/rebeca/monitoria-quadro.webp" width="313" height="280" alt="Rebeca em frente a um quadro com fórmulas, explicando como monitora" loading="lazy" decoding="async">
-      </figure>
-      <div class="dialogo">
-        <img class="avatar" src="assets/rebeca/rosto-neutro.webp" width="56" height="56" alt="Rebeca com expressão neutra">
-        <p class="balao" tabindex="0"><span class="balao__texto">No 3º período fui monitora de Fundamentos da Matemática para Computação.</span></p>
-      </div>
-      <h2>Ensinar</h2>
-    </article>
-
-    <article class="quadrinho quadrinho--dir" data-rosto="piscadinha">
-      <figure class="pose">
-        <img src="assets/rebeca/letramento-idosa.webp" width="329" height="266" alt="Rebeca sentada no chão ao lado de uma senhora de cabelos brancos, mostrando algo no celular" loading="lazy" decoding="async">
-      </figure>
-      <div class="dialogo">
-        <img class="avatar" src="assets/rebeca/rosto-piscadinha.webp" width="56" height="56" alt="Rebeca dando uma piscadinha">
-        <p class="balao" tabindex="0"><span class="balao__texto">Também fui voluntária no programa de letramento digital para idosos.</span></p>
-      </div>
-      <p><strong>Educação e inclusão digital</strong> são duas das coisas que mais me movem.</p>
-    </article>
-  </section>
-
-  <!-- 5 · Pesquisar -->
-  <section class="capitulo" id="pesquisar" data-cena="5">
-    <article class="quadrinho quadrinho--esq" data-rosto="pensando">
-      <figure class="pose">
-        <img src="assets/rebeca/pesquisa-ia.webp" width="265" height="283" alt="Rebeca em frente a uma tela com ícones de inteligência artificial, pesquisando" loading="lazy" decoding="async">
-      </figure>
-      <div class="dialogo">
-        <img class="avatar" src="assets/rebeca/rosto-pensando.webp" width="56" height="56" alt="Rebeca pensativa, com a mão no queixo">
-        <p class="balao" tabindex="0"><span class="balao__texto">Pesquisa com IA virou parte da minha rotina.</span></p>
-      </div>
-      <h2>Pesquisar</h2>
-      <p>Fui voluntária por 3 meses numa iniciação científica sobre o uso de IA na geração de laudos. Hoje faço parte do <strong>AvaliAi</strong>, um projeto de pesquisa que desenvolve uma plataforma para avaliar o impacto de projetos sociais usando IA.</p>
-    </article>
-  </section>
-
-  <!-- 6 · Representar -->
-  <section class="capitulo" id="representar" data-cena="6">
-    <article class="quadrinho quadrinho--dir" data-rosto="rindo">
-      <figure class="pose">
-        <img src="assets/rebeca/caesi-megafone.webp" width="291" height="291" alt="Rebeca falando num megafone, representando os estudantes no CAESI" loading="lazy" decoding="async">
-      </figure>
-      <div class="dialogo">
-        <img class="avatar" src="assets/rebeca/rosto-rindo.webp" width="56" height="56" alt="Rebeca rindo">
-        <p class="balao" tabindex="0"><span class="balao__texto">Em 2025 entrei no CAESI.</span></p>
-      </div>
-      <h2>Representar</h2>
-      <p>No <strong>centro acadêmico do curso</strong> atuo ativamente na representação dos estudantes de Computação.</p>
-    </article>
-  </section>
-
-  <!-- 7 · Construir: caesi-help -->
-  <section class="capitulo" id="caesi-help" data-cena="7">
-    <article class="quadrinho quadrinho--esq quadrinho--largo" data-rosto="surpresa" data-rosto-depois="neutro">
-      <figure class="pose">
-        <img src="assets/rebeca/caesi-help-chat.webp" width="342" height="289" alt="Rebeca apontando para um balão de chat, um ponto de interrogação e um ícone de confirmação" loading="lazy" decoding="async">
-      </figure>
-      <div class="dialogo">
-        <img class="avatar" src="assets/rebeca/rosto-surpresa.webp" width="56" height="56" alt="Rebeca surpresa, de boca aberta">
-        <p class="balao" tabindex="0"><span class="balao__texto">Toda semana chegam muitas dúvidas pra mim.</span></p>
-      </div>
-      <h2>Construir: caesi-help</h2>
-      <p>Como representante, recebo perguntas sobre vários processos do curso, e a resposta nem sempre é fácil de achar. Por isso comecei o <strong>caesi-help</strong>: um chat que responde com base nos documentos do curso e em tudo o que eu sei, para ajudar mais estudantes e diminuir o trabalho repetitivo.</p>
-
-      <div class="chat" id="chat" aria-label="Demonstração do caesi-help">
-        <div class="chat__topo">
-          <span class="chat__nome">caesi-help</span>
-          <span class="chat__aviso">demonstração com respostas pré-escritas, sem IA de verdade aqui</span>
+      <div class="hero__cena">
+        <div class="painel">
+          <img class="painel__foto" src="assets/fotos/restaurante.webp" width="507" height="491" alt="Rebeca sorrindo, de cabelo solto e vestido preto, em um restaurante" decoding="async" fetchpriority="high">
         </div>
-        <div class="chat__mensagens" id="chat-mensagens" aria-live="polite">
-          <p class="msg msg--bot">Oi! Sou o caesi-help. Escolha uma pergunta aí embaixo 👇</p>
+        <a class="pasta pasta--rosa" href="#trajetoria"><span class="pasta__icone" aria-hidden="true"></span><span class="pasta__nome">trajetoria_01</span></a>
+        <a class="pasta pasta--laranja" href="#trajetoria"><span class="pasta__icone" aria-hidden="true"></span><span class="pasta__nome">pesquisa_02</span></a>
+        <a class="pasta pasta--azul" href="#projetos"><span class="pasta__icone" aria-hidden="true"></span><span class="pasta__nome">projetos_03</span></a>
+        <a class="pasta pasta--verde" href="#contato"><span class="pasta__icone" aria-hidden="true"></span><span class="pasta__nome">contato_04</span></a>
+        <p class="legenda">Rebeca <svg class="cursor" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path d="M7 3l11 9.5-5 .8 3 6-2.6 1.3-3-6L7 18.5V3Z" fill="#fff" stroke="#1C1C1E" stroke-width="1.6" stroke-linejoin="round"/></svg></p>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section class="sobre" id="sobre">
+      <div class="janela">
+        <div class="janela__barra" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="janela__tela">
+          <img src="assets/fotos/maratona.webp" width="1000" height="666" alt="Rebeca e uma colega sorrindo, de óculos e medalhas, durante a Maratona Feminina de Programação da UFCG" loading="lazy" decoding="async">
         </div>
-        <div class="chat__perguntas" id="chat-perguntas" role="group" aria-label="Perguntas prontas"></div>
       </div>
-    </article>
-  </section>
-
-  <!-- 8 · Projetos -->
-  <section class="capitulo" id="projetos" data-cena="8">
-    <article class="quadrinho quadrinho--dir quadrinho--largo" data-rosto="piscadinha">
-      <figure class="pose">
-        <img src="assets/rebeca/apontando-tela.webp" width="314" height="419" alt="Rebeca segurando um notebook e apontando para uma janela de código flutuante" loading="lazy" decoding="async">
-      </figure>
-      <div class="dialogo">
-        <img class="avatar" src="assets/rebeca/rosto-piscadinha.webp" width="56" height="56" alt="Rebeca dando uma piscadinha">
-        <p class="balao" tabindex="0"><span class="balao__texto">Algumas coisas que estou construindo.</span></p>
+      <div class="sobre__texto">
+        <h2 class="script">Oi, eu sou a Rebeca!</h2>
+        <p class="justo"><strong>Estudante de Computação</strong> apaixonada por usar tecnologia para ajudar pessoas de verdade, com <strong>IA aplicada a problemas reais</strong>, educação e inclusão digital.</p>
+        <p class="justo">Saí de Floriano, no Piauí, para Campina Grande, na Paraíba. Hoje estou no <strong>6º período</strong> e movimento a <strong>representação estudantil</strong> do meu curso.</p>
+        <p class="faixa-escura" aria-label="Lugares por onde passei">
+          <span>IFPI</span><span>UFCG</span><span>CAESI</span><span>AvaliAi</span>
+        </p>
       </div>
-      <h2>Projetos</h2>
+    </section>
 
-      <ul class="cartoes">
-        <li class="cartao">
-          <h3>caesi-help</h3>
-          <p><strong>Problema:</strong> dúvidas repetidas sobre processos do curso que chegam toda semana aos representantes.</p>
-          <p><strong>Meu papel:</strong> comecei e desenvolvo o projeto.</p>
-          <p class="cartao__links"><a href="#caesi-help">Ver a demo acima</a></p>
-        </li>
-        <li class="cartao">
-          <h3>AvaliAi</h3>
-          <p><strong>Problema:</strong> avaliar o impacto de projetos sociais usando IA.</p>
-          <p><strong>Meu papel:</strong> faço parte do projeto de pesquisa.</p>
-        </li>
-      </ul>
-      <figure class="pose pose--canto">
-        <img src="assets/rebeca/notebook-sentada.webp" width="283" height="415" alt="Rebeca sentada no chão, de pernas cruzadas, programando no notebook" loading="lazy" decoding="async">
-      </figure>
-    </article>
-  </section>
-
-  <!-- 9 · Fora do código -->
-  <section class="capitulo" id="fora-do-codigo" data-cena="9">
-    <article class="quadrinho quadrinho--esq quadrinho--largo" data-rosto="piscadinha">
-      <div class="duas-poses">
-        <button class="pose pose--volei" id="volei" type="button" aria-label="Rebeca com uniforme de vôlei camisa 7 e a bola na mão. Ative para a bola dar um pulinho">
-          <img src="assets/rebeca/volei.webp" width="264" height="478" alt="" loading="lazy" decoding="async">
-        </button>
-        <figure class="pose">
-          <img src="assets/rebeca/fone-musica.webp" width="278" height="406" alt="Rebeca de fone de ouvido, dançando e ouvindo música" loading="lazy" decoding="async">
+    <!-- Trajetória -->
+    <section class="trajetoria" id="trajetoria">
+      <h2 class="titulo-grande">Minha trajetória</h2>
+      <div class="trajetoria__grade">
+        <ol class="linha">
+          <li><span class="linha__ano">2021</span><h3>IFPI, Floriano (PI)</h3><p>Técnico em informática integrado ao ensino médio. Fui <strong>presidente do grêmio estudantil</strong>.</p></li>
+          <li><span class="linha__ano">2021–24</span><h3>Jovem aprendiz</h3><p>Meu primeiro trabalho, antes de me mudar para a Paraíba.</p></li>
+          <li><span class="linha__ano">2024</span><h3>UFCG, Campina Grande (PB)</h3><p>Ciência da Computação. Hoje no <strong>6º período</strong>.</p></li>
+          <li><span class="linha__ano">Ensinar</span><h3>Monitoria e voluntariado</h3><p>Monitora de Fundamentos da Matemática para Computação e voluntária em <strong>letramento digital para idosos</strong>.</p></li>
+          <li><span class="linha__ano">Pesquisar</span><h3>IA aplicada</h3><p>Iniciação científica sobre IA na geração de laudos e, hoje, o <strong>AvaliAi</strong>.</p></li>
+          <li><span class="linha__ano">2025</span><h3>CAESI</h3><p>Represento os estudantes de Computação no centro acadêmico do curso.</p></li>
+        </ol>
+        <figure class="trajetoria__foto">
+          <img src="assets/fotos/evento.webp" width="480" height="640" alt="Rebeca sentada num pufe rosa, sorrindo, em um grande evento de tecnologia" loading="lazy" decoding="async">
         </figure>
       </div>
-      <div class="dialogo">
-        <img class="avatar" src="assets/rebeca/rosto-piscadinha.webp" width="56" height="56" alt="Rebeca dando uma piscadinha">
-        <p class="balao" tabindex="0"><span class="balao__texto">Fora da tela, sou apaixonada por vôlei.</span></p>
+    </section>
+
+    <!-- Projetos -->
+    <section class="projetos" id="projetos">
+      <h2 class="titulo-grande">Projetos</h2>
+      <div class="projetos__grade">
+        <article class="destaque" id="caesi-help">
+          <h3 class="script script--md">caesi-help</h3>
+          <p><strong>Problema:</strong> toda semana chegam aos representantes dúvidas repetidas sobre processos do curso.</p>
+          <p><strong>Solução:</strong> um chat que responde com base nos documentos do curso, para ajudar mais estudantes e diminuir o trabalho repetitivo.</p>
+          <p><strong>Meu papel:</strong> comecei e desenvolvo o projeto.</p>
+
+          <div class="chat" id="chat" aria-label="Demonstração do caesi-help">
+            <div class="chat__topo">
+              <span class="chat__nome">caesi-help</span>
+              <span class="chat__aviso">demonstração com respostas pré-escritas, sem IA de verdade aqui</span>
+            </div>
+            <div class="chat__mensagens" id="chat-mensagens" aria-live="polite">
+              <p class="msg msg--bot">Oi! Sou o caesi-help. Escolha uma pergunta aí embaixo 👇</p>
+            </div>
+            <div class="chat__perguntas" id="chat-perguntas" role="group" aria-label="Perguntas prontas"></div>
+          </div>
+        </article>
+
+        <article class="destaque destaque--claro">
+          <h3 class="script script--md">AvaliAi</h3>
+          <p><strong>Problema:</strong> avaliar o impacto de projetos sociais usando IA.</p>
+          <p><strong>Meu papel:</strong> faço parte do projeto de pesquisa.</p>
+        </article>
       </div>
-      <h2>Fora do código</h2>
-      <p>Jogo vôlei como <strong>ponteira</strong> desde o ensino médio. A quadra me ensinou muito sobre trabalho em equipe e motivação.</p>
-      <p><strong>Música:</strong> sou de MPB e amo Djavan e Tim Maia.</p>
-    </article>
-  </section>
+    </section>
 
-  <!-- 10 · Próximos capítulos (a Rebeca vai embora de costas) -->
-  <section class="capitulo" id="proximos-capitulos" data-cena="10" data-modo="costas">
-    <article class="quadrinho quadrinho--dir" data-rosto="pensando">
-      <figure class="pose pose--rosto">
-        <img src="assets/rebeca/rosto-mao-no-rosto.webp" width="160" height="132" alt="Rebeca com a mão no rosto, pensativa" loading="lazy" decoding="async">
-      </figure>
-      <div class="dialogo">
-        <img class="avatar" src="assets/rebeca/rosto-pensando.webp" width="56" height="56" alt="Rebeca pensativa, com a mão no queixo">
-        <p class="balao" tabindex="0"><span class="balao__texto">E agora?</span></p>
+    <!-- Contato -->
+    <section class="contato" id="contato">
+      <img class="contato__foto" src="assets/fotos/maratona-retrato.webp" width="400" height="400" alt="Rebeca sorrindo, de óculos e cabelo solto" loading="lazy" decoding="async">
+      <div>
+        <h2 class="titulo-grande">Contato</h2>
+        <p>Estou aberta a <strong>estágios, pesquisa e projetos com impacto social</strong>.</p>
+        <a class="selecao" href="https://github.com/rebecasouzag" rel="me">
+          <span class="selecao__texto">Falar comigo no GitHub</span>
+        </a>
       </div>
-      <h2>Próximos capítulos</h2>
-      <p>Os próximos capítulos ainda estão sendo escritos. ✍️</p>
-      <figure class="pose pose--canto pose--canto-baixo">
-        <img src="assets/rebeca/livros-mochila.webp" width="228" height="444" alt="Rebeca de mochila, carregando uma pilha de livros" loading="lazy" decoding="async">
-      </figure>
-      <figure class="pose pose--so-sem-movimento">
-        <img src="assets/rebeca/costas.webp" width="211" height="289" alt="Rebeca de costas, indo embora de mochila e deixando um coração no ar" loading="lazy" decoding="async">
-      </figure>
-    </article>
-  </section>
+    </section>
+  </main>
 
-  <!-- 11 · Contato -->
-  <section class="capitulo capitulo--contato" id="contato" data-cena="11" data-modo="sumiu">
-    <article class="quadrinho quadrinho--esq quadrinho--largo" data-rosto="rindo">
-      <figure class="pose">
-        <img src="assets/rebeca/comemorando.webp" width="198" height="304" alt="Rebeca pulando de braços abertos, comemorando" loading="lazy" decoding="async">
-      </figure>
-      <div class="dialogo">
-        <img class="avatar" src="assets/rebeca/rosto-rindo.webp" width="56" height="56" alt="Rebeca rindo">
-        <p class="balao" tabindex="0"><span class="balao__texto">Vamos conversar?</span></p>
-      </div>
-      <h2>Contato</h2>
-      <p>Estou aberta a <strong>estágios, pesquisa e projetos com impacto social</strong>.</p>
-      <p class="botoes">
-        <a class="botao" href="https://github.com/rebecasouzag" rel="me">GitHub</a>
-      </p>
-    </article>
-  </section>
+</div>
 
-  <footer class="rodape">
-    <p>Feito à mão com HTML, CSS e JavaScript, sem framework. Piauí ♥ Paraíba.</p>
-  </footer>
-</main>
-
-<script src="js/reacoes.js" defer></script>
 <script src="js/caesi-demo.js" defer></script>
-<script src="js/main.js" defer></script>
 </body>
 </html>
